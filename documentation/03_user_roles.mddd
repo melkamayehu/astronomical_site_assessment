@@ -1,0 +1,97 @@
+# 03. User Roles and Permissions
+
+## 1. Introduction
+
+The Ethiopia Astronomical Observing Site Assessment System will support three main user roles: General Users, Researchers, and Administrators.
+
+Each role will have different permissions depending on its purpose and responsibilities.
+
+## 2. General User
+
+### Description
+General users are visitors who want to explore and evaluate astronomical observing locations in Ethiopia.
+
+### Responsibilities and Capabilities
+- Access the application without researcher privileges.
+- Select observing locations using an interactive map or dropdown list.
+- View available environmental conditions.
+- View astronomical sky-quality assessments.
+- View observing suitability scores.
+- Compare multiple observing locations.
+- View automatically generated location recommendations.
+
+### Restrictions
+- Cannot access historical assessment information.
+- Cannot manage datasets.
+- Cannot access administrative functions.
+
+## 3. Researcher
+
+### Description
+Researchers are authorized users who require additional scientific information for astronomical research and analysis.
+
+### Responsibilities and Capabilities
+- Access all general user assessment features.
+- Select and compare observing locations.
+- View environmental and sky-quality assessment results.
+- Access historical assessment information.
+- Explore historical trends and changes in observing conditions.
+- Examine available assessment information for research purposes.
+
+### Restrictions
+- Must authenticate before accessing researcher features.
+- Cannot modify system datasets.
+- Cannot upload or delete datasets.
+- Cannot download datasets.
+- Has view-only access to historical information and datasets.
+
+## 4. Administrator
+
+### Description
+Administrators are responsible for maintaining the application and managing its data and users.
+
+### Responsibilities and Capabilities
+- Access the administrative interface.
+- Add new datasets.
+- Update existing datasets.
+- Manage available observing location records.
+- Manage researcher accounts and access permissions.
+- Monitor data availability and system information.
+- Maintain the overall application.
+
+### Restrictions
+- Administrative operations must require authentication.
+- Dataset modifications must follow appropriate validation procedures.
+- User access must be managed securely.
+
+## 5. User Permission Matrix
+
+| System Function | General User | Researcher | Administrator |
+|---|---|---|---|
+| Access application | Yes | Yes | Yes |
+| Select locations | Yes | Yes | Yes |
+| View current assessment | Yes | Yes | Yes |
+| Compare locations | Yes | Yes | Yes |
+| View recommendations | Yes | Yes | Yes |
+| Access historical information | No | Yes | No |
+| Explore historical trends | No | Yes | No |
+| View datasets | No direct access | Yes | Yes |
+| Download datasets | No | No | As authorized |
+| Add datasets | No | No | Yes |
+| Update datasets | No | No | Yes |
+| Delete datasets | No | No | As authorized |
+| Manage researcher accounts | No | No | Yes |
+
+## 6. Authentication and Authorization
+
+- General users can access publicly available application features.
+- Researchers must log in to access historical information.
+- Administrators must log in to access administrative functions.
+- The system shall enforce permissions based on user roles.
+- Unauthorized access to restricted features shall be prevented.
+
+## 7. Summary
+
+The system will provide different levels of access to support public exploration, scientific research, and system administration.
+
+General users will focus on current observing conditions and location comparisons. Researchers will have additional access to historical information, while administrators will manage datasets and user accounts.
